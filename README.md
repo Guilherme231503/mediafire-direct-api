@@ -3,8 +3,10 @@
 Coloque um link do MediaFire depois de `/api-` e o download começa direto, sem precisar clicar no botão.
 
 ```
-https://SEU-ENDERECO/api-https://www.mediafire.com/file/ID/nome/file
+https://mediafire-direct-api.vercel.app/api-https://www.mediafire.com/file/ID/nome/file
 ```
+
+Esse endereço está no ar. Para ter o seu, siga os passos abaixo e troque `SEU-ENDERECO` nos exemplos.
 
 ## Hospedar
 
