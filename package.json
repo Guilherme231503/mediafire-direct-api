@@ -1,0 +1,13 @@
+{
+  "name": "mediafire-direct-api",
+  "version": "1.0.0",
+  "description": "API que transforma um link do MediaFire em download direto",
+  "type": "module",
+  "exports": "./src/handler.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
